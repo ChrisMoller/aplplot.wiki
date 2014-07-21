@@ -12,7 +12,7 @@ A few example images:
 
 ![Sine and cosine curves](http://mollerware.com/images/sincos.svg)
 
-![Product of sine and cosine curves](http://mollerware.com/images/product.png)
+![Product of sine and cosine curves](http://mollerware.com/images/product.ps)
 
 ![Logarithmic plot of 2^x](http://mollerware.com/images/log.png)
 
