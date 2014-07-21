@@ -20,6 +20,8 @@ A few example images:
 
 ![Lissajous plot of cos(x) vs sin(2x)](http://mollerware.com/images/lis1.png)
 
+![Complex vector](http://mollerware.com/images/complex.png)
+
 These examples were produced by the following APL program:
 
 * plotsincos;c;s;p;q
