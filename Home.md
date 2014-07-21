@@ -22,13 +22,13 @@ A few example images:
 
 These examples were produced by the following APL program:
 
-[0] plotsincos;c;s;p;q
-[1] c←2○(⍳128)÷6
-[2] s←1○2×(⍳128)÷6
-[3] 'xcol 1; tlabel "Lissajous axis 1"' plot ⍉2 128⍴s,c
-[4] 'xcol 0; tlabel "Lissajous axis 0"' plot ⍉2 128⍴s,c
-[5] 'xcol -1; tlabel "sin and cos"' plot ⍉2 128⍴s,c
-[6] p   s×c
-[7] 'tlabel "Product of sin and cos"' plot p
-[8] 'ylog on; tlabel "y = 2^x"' plot 2⋆((⍳100)÷10)
-[9] 'ylog off' plot ''
+* [0] plotsincos;c;s;p;q
+* [1] c←2○(⍳128)÷6
+* [2] s←1○2×(⍳128)÷6
+* [3] 'xcol 1; tlabel "Lissajous axis 1"' plot ⍉2 128⍴s,c
+* [4] 'xcol 0; tlabel "Lissajous axis 0"' plot ⍉2 128⍴s,c
+* [5] 'xcol -1; tlabel "sin and cos"' plot ⍉2 128⍴s,c
+* [6] p   s×c
+* [7] 'tlabel "Product of sin and cos"' plot p
+* [8] 'ylog on; tlabel "y = 2^x"' plot 2⋆((⍳100)÷10)
+* [9] 'ylog off' plot ''
