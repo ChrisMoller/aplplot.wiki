@@ -18,7 +18,7 @@ A few example images:
 
 ![Lissajous plot of sin(2x) vs cos(x)](http://mollerware.com/images/lis0.png)
 
-![Lissajous plot of cos(x) vs sin(2x)](http://mollerware.com/images/lis1.png)
+![Lissajous plot of cos(x) vs sin(2x)](http://mollerware.com/images/lissa1.png)
 
 ![Complex vector](http://mollerware.com/images/complex.png)
 
