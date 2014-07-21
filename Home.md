@@ -10,7 +10,7 @@ x and y axes may be on logarithmic scales and titling and labelling capabilities
 
 A few example images:
 
-![Sine and cosine curves](http://mollerware.com/images/sincos.png)
+![Sine and cosine curves](http://mollerware.com/images/sincos.svg)
 
 ![Product of sine and cosine curves](http://mollerware.com/images/product.png)
 
