@@ -22,20 +22,24 @@ A few example images:
 
 ![Complex vector](http://mollerware.com/images/complex.png)
 
+![polar plot](http://mollerware.com/images/polar.png)
+
 These examples were produced by the following APL program:
 
-*       ∇plotfile[⎕]∇
-* [0] plotfile;c;s;p;q
-* [1] c←2○(⍳128)÷6
-* [2] s←1○2×(⍳128)÷6
-* [3] 'bgwhite; xcol 1; tlabel "Lissajous axis 1"; dest png; file "lissa1.png"' plot ⍉2 128⍴s,c
-* [4] 'xcol 0; tlabel "Lissajous axis 0"; dest pdf; file "lissa0.pdf"' plot ⍉2 128⍴s,c
-* [5] 'background 100 100 255;xcol -1; tlabel "sin and cos"; dest svg; file "sincos.svg"' plot ⍉2 128⍴s,c
-* [6] p ←s×c
-* [7] 'tlabel "Product of sin and cos"; dest ps; file "product.ps"' plot p
-* [8] 'ylog on; tlabel "y = 2^x"; dest eps; file "log.eps"' plot 2⋆((⍳100)÷10)
-* [9] 'ylog off' plot ''
-* [10] s←1○(⍳128)÷6
-* [11] q←c+s×0J1
-* [12] 'bgblack; tlabel "Complex vector"; dest png; file "complex.png"' plot q
-* [13] 'dest screen' plot ''
+      ∇plotfile[⎕]∇
+[0] plotfile;c;s;p;q
+[1] c←2○(⍳128)÷6
+[2] s←1○2×(⍳128)÷6
+[3] 'xy' plot ''
+[4] 'bgwhite; xcol 1; tlabel "Lissajous axis 1"; dest png; file "lissa1.png"' plot ⍉2 128⍴s,c
+[5] 'xcol 0; tlabel "Lissajous axis 0"; dest pdf; file "lissa0.pdf"' plot ⍉2 128⍴s,c
+[6] 'background 100 100 255;xcol -1; tlabel "sin and cos"; dest svg; file "sincos.svg"' plot ⍉2 128⍴s,c
+[7] p ←s×c
+[8] 'tlabel "Product of sin and cos"; dest ps; file "product.ps"' plot p
+[9] 'ylog on; tlabel "y = 2^x"; dest eps; file "log.eps"' plot 2⋆((⍳100)÷10)
+[10] 'ylog off' plot ''
+[11] s←1○(⍳128)÷6
+[12] q←c+s×0J1
+[13] 'bgblack; tlabel "Complex vector"; dest png; file "complex.png"' plot q
+[14] 'tlabel "Polar plot"; polar; degrees; dest png; file "polar.png"' plot ⍳360
+[15] 'dest screen' plot ''
