@@ -46,7 +46,7 @@ These examples were produced by the following APL program:
 * [15] 'dest screen' plot ''
 * [16] 'reset' plot ''
 
-![Animated plot](https://github.com/ChrisMoller/aplplot/tree/master/video/sine.gif)
+![Animated plot](http://mollerware.com/images/sine.gif)
 
 This was created with a C driver and a shell script:
 
