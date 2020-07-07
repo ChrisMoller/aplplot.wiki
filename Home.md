@@ -45,9 +45,14 @@ These examples were produced by the following APL program:
 * [15] 'dest screen' plot ''
 * [16] 'reset' plot ''
 
+
+
+
 ![Animated plot](http://mollerware.com/images/sine.gif)
 
 This was created with a C driver and a shell script:
+
+## animate.c
 
 * #include <stdio.h>
 * #include <stdlib.h>
@@ -67,6 +72,8 @@ This was created with a C driver and a shell script:
 *     fprintf (stderr, "%d\n", i);
 *   }
 * }
+
+## mkvid
 
 * #!/bin/sh
 *   
