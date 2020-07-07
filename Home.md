@@ -71,3 +71,13 @@ This was created with a C driver and a shell script:
 *     fprintf (stderr, "%d\n", i);
 *   }
 * }
+
+## mkvid
+
+* #!/bin/sh
+*   
+* rm -f *.avi *.png *.mkv *.gif
+
+* ./animate 112
+* ffmpeg -framerate 20 -i frame%04d.png sine.gif
+
