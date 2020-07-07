@@ -1,4 +1,3 @@
-![Animated plot](https://github.com/ChrisMoller/aplplot/tree/master/video/sine.gif)
 Welcome to the aplplot wiki!
 
 aplplot is a library extension of GNU APL, providing 2D and 3D visualisation capability.  It's based on the PLplot package and presently provides capabilities for:
