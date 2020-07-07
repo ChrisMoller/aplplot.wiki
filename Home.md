@@ -1,3 +1,4 @@
+![Animated plot](https://github.com/ChrisMoller/aplplot/tree/master/video/sine.gif)
 Welcome to the aplplot wiki!
 
 aplplot is a library extension of GNU APL, providing 2D and 3D visualisation capability.  It's based on the PLplot package and presently provides capabilities for:
@@ -44,3 +45,33 @@ These examples were produced by the following APL program:
 * [14] 'tlabel "Polar plot"; polar; degrees; dest png; file "polar.png"' plot ⍳360
 * [15] 'dest screen' plot ''
 * [16] 'reset' plot ''
+
+![Animated plot](https://github.com/ChrisMoller/aplplot/tree/master/video/sine.gif)
+
+This was created with a C driver and a shell script:
+
+#include <stdio.h>
+#include <stdlib.h>
+           
+int
+main (int ac, char *av[])
+{
+  if (ac < 1) return 1;
+  int c = atoi (av[1]);
+  int i;
+#define BFR_SZ 256
+  char bfr[BFR_SZ];
+  for (i = 0; i < c; i++) {
+    snprintf (bfr, BFR_SZ,
+              "apl --LX \"z←'libaplplot.so' ⎕FX 'plot'\" --eval \"z←'bgblack; file frame%04d.png' plot 2○(%d+⍳128)÷6\"", i,i);
+    int rc = system (bfr);
+    fprintf (stderr, "%d\n", i);
+  }
+}
+
+#!/bin/sh
+  
+rm -f *.avi *.png *.mkv *.gif
+
+./animate 112
+ffmpeg -framerate 20 -i frame%04d.png sine.gif
